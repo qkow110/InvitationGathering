@@ -1,0 +1,10 @@
+/* build.ps1 가 invitation.conf 에서 생성했습니다. 직접 고치지 않습니다. */
+window.__INV__='.';
+window.__PHOTOS__='photos/';
+window.__ORIGIN__="https://qkow110.github.io";
+window.__NO_API__=true;
+window.__WEDDING__={"at":"2027-01-09T18:00:00+09:00","firstMetAt":"2027-01-09T18:00:00+09:00","groom":{"name":"전영태","short":"영태","en":"YoungTae Jeon","initial":"","role":"","parents":[],"rankKo":"안양대학교_13학번","rank":"Anyang University[12]","mbti":"","hobby":"","note":"// always on-call for her","photo":"demo-groom.jpg","photoFocus":"50% 30%","photoZoom":1},"bride":{"name":"김유진","short":"유진","en":"YuJin Kim","initial":"","role":"","parents":[],"rankKo":"안양대학교_17학번","rank":"Anyang University[16]","mbti":"","hobby":"","note":"// her promises always resolve","photo":"demo-bride.jpg","photoFocus":"50% 30%","photoZoom":1},"venue":{"name":"안양 풍경오리돌판구이","hall":"","address":"경기 안양시 만안구 양화로28번길 39","floor":"1층","addressCopy":"경기 안양시 만안구 양화로28번길 39","subway":"1호선 안양역","subwayShort":"1호선 안양역","lat":37.3979005,"lng":126.9155536,"zoom":17},"map":{"naver":"https://naver.me/IDFnZk3I","kakao":"https://place.map.kakao.com/14529532"},"photos":{"main":"demo-cover.jpg","mainDev":"demo-cover-dev.jpg","bless":"demo-bless.jpg","gallery":["demo-g01.jpg","demo-g02.jpg","demo-g03.jpg","demo-g04.jpg","demo-g05.jpg","demo-g06.jpg","demo-g07.jpg","demo-g08.jpg","demo-g09.jpg"],"galleryPageOrder":{"main":[],"dev":[]}}};
+window.__NAVER_MAP_KEY__="";
+window.__KAKAO_KEY__="";
+window.__GA_ID__="";
+window.__GIFT__="m63e9j470WxxrvO52ydgetGxa/JHWp1aBYzpzoxGcAdBX4xL+PEivKvIvImTDTxGkdQ2RP7cPYisHgUzFOLTF5fUcsIQGrtLHcCCizFMTw3zzhSStbDWcWV/hLgr6gsoriQW5WcxbqX9qlxDia5eb7FvWqS3qtS63L5TaoJ459U2gLX1sbqQLDJ4pakDpqBt0y5p75WQNkxXEvjTC9mmHslILYrIijRLg7dkB6ktf/BfDHjN19F4GlUI+hiyGHHMYNrBd1Aul1tTGI6OLN7HDyEERs/18Auxt3LYLnn0mrUpOzEr76pc4Osv0jEKt5DjciMRLe/y2iQLvm+2tUMqtzd0HnazsxyjvbGLt4plWXG+3mmJbMJqg8kXZUEMluifCVa8F8DYfpmfRyAbQdzw0B8VtkGUnTOTjVD0huUfdQnX/gQV0do82NERAgGjF2kRqMc/05iAi1dOoARh53GHpy70jn0vOF754roAe6Ehwv1jvpYyOWtUv7b/XXGjNhFlznob1/GA//vzuCI6z3cg50F1T/POmR0NeiKl9SAGJscF06EFSFqs082aYFucHCLdQ4PkXwUAtIyqzyU=";
