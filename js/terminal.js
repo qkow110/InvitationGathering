@@ -267,7 +267,7 @@ function renderPerson(elId, who, p) {
     `struct person <span class="k">${who}</span> = {`,
     `  .name    = <span class="v">"${esc(p.name)}"</span>,   <span class="c">/* ${esc(p.en)} */</span>`,
     // `  .parents = { <span class="v">"${esc(p.parents[0])}"</span>, <span class="v">"${esc(p.parents[1])}"</span> },`,
-    `  .native    = <span class="v">${p.rank}</span>,   <span class="c">/* ${p.rankKo} */</span>`,
+    `  .native  = <span class="v">${p.rank}</span>,   <span class="c">/* ${p.rankKo} */</span>`,
     // `  .role    = <span class="v">"${esc(p.role)}"</span>,`,
     `  .state   = <span class="k">TASK_MARRIED</span>,`,
     '};',
